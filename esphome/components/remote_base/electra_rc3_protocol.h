@@ -31,9 +31,9 @@ struct ElectraRC3Data {
 
 class ElectraRC3Protocol : public RemoteProtocol<ElectraRC3Data> {
  public:
-  void encode(RemoteTransmitData *dst, const ElectraRC3Data &data) override;
-  optional<ElectraRC3Data> decode(RemoteReceiveData src) override;
-  void dump(const ElectraRC3Data &data) override;
+  void encode(RemoteTransmitData *dst, const ElectraRC3Data &data);
+  optional<ElectraRC3Data> decode(RemoteReceiveData src);
+  void dump(const ElectraRC3Data &data);
 };
 
 DECLARE_REMOTE_PROTOCOL(ElectraRC3)
